@@ -5,7 +5,7 @@ Here is an overview of the script. Labels like **[BUTTON]** mean **SHIFT + BUTTO
 The script controls 8 channels at a time. The two **Channel Page** buttons switch to the next/previous channel page. **Shift+ChannelPage** switches to the next/previous device.
 
 The four **encoder group buttons** (upper right) determine the mode of the two button rows left of them. 
-(!) You can either **press** those buttons shortly to switch to that mode, or **hold** them to make them **switch back automatically** to the previously selected mode after button-release, e.g. if you just want to quickly unmute a channel.
+(!) You can **hold** those button, so they will **switch back automatically** to the previously selected mode after release, e.g. if you just want to quickly unmute a channel. If you hit them shortly, the mode remains selected.
 
 ## Mode "SOLO/MUTE"
 Upper buttons toggle the channel **SOLO**, lower buttons the channel **MUTE**.
