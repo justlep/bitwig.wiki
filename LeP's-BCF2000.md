@@ -17,6 +17,8 @@ The upper buttons toggle the channel **ARMED**, the lower buttons set the channe
 
 ## Mode "VALUE TYPE" 
 
+[![][mainButtonsImage]][mainButtonsImage]
+
 The upper **buttons 1-6** determine what type of value (red labels) is assigned to the encoders, the lower buttons do the same for the faders, so you can have any kind of value either on the encoders or on the faders anytime.  
 Available value types are:
 * **Volume** (per channel)
@@ -30,10 +32,15 @@ Available value types are:
 What's controlled in the value page depends on the value type:
 * **Send**: pages 1 to 6 mean SEND1 to SEND6
 * **Parameters**: paramter pages **Common**, **Envelope** and any **user-created** ones. 
-* **UserControls** page buttons switch between 6 pages of freely-assignable user controls (8 per page, 48 altogether).
+* **UserControls** 6 pages of freely-assignable user controls (8 per page, 48 altogether).
+
+## Mode "VALUE PAGE" 
+**Buttons 1-6** allow directly choosing the value page while **Button 7+8** work just like in VALUE TYPE mode.
 
 [Morpher Demo][morpherDemo]
 
 
 [overviewImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/LeP's-BCF-2000.png
+[mainButtonsImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/fragments/main-buttons.png
+
 [morpherDemo]: http://dl.justlep.net/morpher/
