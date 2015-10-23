@@ -36,7 +36,7 @@ What's controlled in the value page depends on the value type:
 ## Mode "VALUE PAGE" 
 **Buttons 1-6** allow directly choosing the value page while **Button 7+8** work just like in VALUE TYPE mode.
 
-## Muting noisy faders
+## Mute noisy faders
 You can "mute" the faders temporarily by pressing **SHIFT+STOP**, so they won't follow value changes in Bitwig anymore but still send MIDI data when YOU move them. When you re-enable them, they will be positioned correctly again.
 
 ## Mode "Morpher"
