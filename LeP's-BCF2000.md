@@ -29,9 +29,9 @@ Available value types are:
 
 **Buttons 7 and 8** switch to the prev/next value page. The buttons remain dark if there is no such page. 
 What's controlled in the value page depends on the value type:
-* **Send**: pages 1 to 6 mean SEND1 to SEND6
-* **Parameters**: paramter pages **Common**, **Envelope** and any **user-created** ones. 
-* **UserControls** 6 pages of freely-assignable user controls (8 per page, 48 altogether).
+* **Send**: pages 1 to 6 mean SEND1 to SEND6 of the respective channel
+* **Parameters**: paramter pages **Common**, **Envelope** and any **user-created** ones for the selected device
+* **UserControls** 6 pages of freely-assignable user controls (8 per page, 48 altogether)
 
 ## Mode "VALUE PAGE" 
 **Buttons 1-6** allow directly choosing the value page while **Button 7+8** work just like in VALUE TYPE mode.
