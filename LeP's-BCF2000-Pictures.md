@@ -1,6 +1,6 @@
 ![][full]
 
-I replaced the fader caps with some nicer ones from **Alps**.  
+I replaced the fader caps with some nicer ones from **Alps**. Really nice grip now, and I can finally tell fader 4 from 5 at first glance ;).  
 (Lever 1. Ridiculous 51 Cents at [reichelt.de][faderShopUrl])
 
 --------------------
