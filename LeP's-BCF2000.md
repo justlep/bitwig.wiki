@@ -1,4 +1,4 @@
-An overview of all functionalities. (Labels like [BUTTON] mean SHIFT + BUTTON pressed)
+Here is an overview of the script. Labels like **[BUTTON]** mean **SHIFT + BUTTON**.
 
 [![][overviewImage]][overviewImage]
 
