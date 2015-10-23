@@ -24,7 +24,7 @@ If the current value type for the encoders is **Volume**, **Pan**, **Send**, onl
 
 If the current value type for the encoders is **Parameter**, only three parameter pages will be morphed: **Common**, **Envelope** and the **currently selected user-defined** page. (Implementation of parameter pages is very sub-optimal in Bitwig's Controller API :(. As of Bitwig 1.3 it doesn't work reliably for VST devices also).
 
-That's it. Give it a try.
+That's it. Give it a try :)
 
 [morpherDemoUrl]: http://dl.justlep.net/morpher/
 [overviewImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/LeP's-BCF-2000.png
