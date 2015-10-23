@@ -1,4 +1,4 @@
-An overview of all functionalities. **[BUTTON]** mean **SHIFT + BUTTON** pressed.
+An overview of all functionalities. (Labels like [BUTTON] mean SHIFT + BUTTON pressed)
 
 [![][overviewImage]][overviewImage]
 
