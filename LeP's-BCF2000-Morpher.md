@@ -1,4 +1,4 @@
-The morpher is a beast I'd love to see implemented as a Bitwig device someday. The idea is following:
+The snapshot Morpher is a concept I'd love to see implemented as a Bitwig device someday. The idea is following:
 
 1. The upper encoders are controlling whatever values, e.g. the script's usercontrols. You assigned those usercontrols to some synthesizer's parameters. 
 2. You like the sound and make a snapshot of the current status of all usercontrols. 
