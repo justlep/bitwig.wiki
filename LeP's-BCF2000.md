@@ -1,13 +1,16 @@
+The image shows all functions of the script. Labels in [brackets] means **SHIFT + that button**.
+
 [![][overviewImage]][overviewImage]
 
-The script controls 8 channels at a time. Use the two **Channel Page** buttons to switch to the next/previous 8 channels.
+The script controls 8 channels at a time. The two **Channel Page** buttons switch to the next/previous channel page. **Shift+ChannelPage** switches to the next/previous device.
 
-The four encoder group buttons (upper right) determine what the two button rows left of them are controlling.
+The four **encoder group buttons** (upper right) determine the mode of the two button rows left of them. 
+(!) You can either **press** those buttons shortly to switch to that mode, or **hold** them to make them **switch back automatically** to the previously selected mode after button-release, e.g. if you just want to quickly unmute a channel.
 
 ## Mode "SOLO/MUTE"
 Upper buttons toggle the channel **SOLO**, lower buttons the channel **MUTE**.
 
-In Bitwig's preferences dialog for the script, you can decide if SOLO is **exclusive** or not, i.e. soloing one channel will un-solo the others (default: non-exclusive).
+You can configure whether SOLO is **exclusive** or not, i.e. soloing one channel will un-solo all others (default: non-exclusive). You can change the setting in Bitwig's preference dialog for the controller script.
 
 ## Mode "ARM/SELECT"
 The upper buttons toggle the channel **ARMED**, the lower buttons select the active channel.
