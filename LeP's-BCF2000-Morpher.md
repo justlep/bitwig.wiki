@@ -4,7 +4,7 @@ The snapshot Morpher is a concept I'd love to see implemented as a Bitwig device
 2. You like the sound and make a snapshot of the current status of all usercontrols. 
 3. You twist the encoders (in all theirs pages) till the next nice sound, and you make a second snapshot of that and so forth.  
 4. Next, you define one of the saved snapshots to become your **"reference"**. 
-5. You use the faders to "mix" the values of the other snapshots into the reference snapshot. I.e., depending on the number of synth parameters you have mapped, you morph one sound into another.
+5. You use the faders to "mix" the values of the other snapshots into the reference snapshot. I.e., depending on the number of synth parameters you have mapped, you morph one sound into another, not by mixing their audio but by their parameters. 
 
 You can try a little [Morpher Demo here][morpherDemoUrl].
 
