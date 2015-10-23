@@ -1,6 +1,7 @@
 ![][full]
 
-I replaced the fader caps with some nicer ones from **Alps** (Lever 1; just 51 Cents at [reichelt.de][faderShopUrl]).
+I replaced the fader caps with some nicer ones from **Alps**.  
+(Lever 1. Ridiculous 51 Cents at [reichelt.de][faderShopUrl])
 
 --------------------
 
