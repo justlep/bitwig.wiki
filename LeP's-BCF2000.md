@@ -27,10 +27,10 @@ Available value types are:
 * **Parameters** (for the currently selected device)
 * **UserControls** (global)
 
-**Buttons 7 and 8** switch to the prev/next value page. The buttons remain dark if there is no such page. 
+**Buttons 7 and 8** switch to the previous/next value page. They remain dark if there is no such page. 
 What's controlled in the value page depends on the value type:
 * **Send**: pages 1 to 6 mean SEND1 to SEND6 of the respective channel
-* **Parameters**: paramter pages **Common**, **Envelope** and any **user-created** ones for the selected device
+* **Parameters**: parameter pages **Common**, **Envelope** and any **user-defined** ones for the selected device via rightclick->**Edit Panel Mappings** on a device (When enabled, popup notifications will keep you informed about the currently selected parameter page name)
 * **UserControls** 6 pages of freely-assignable user controls (8 per page, 48 altogether)
 
 ## Mode "VALUE PAGE" 
