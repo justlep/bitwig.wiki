@@ -13,7 +13,7 @@ Upper buttons toggle the channel **SOLO**, lower buttons the channel **MUTE**.
 You can configure whether SOLO is **exclusive** or not, i.e. soloing one channel will un-solo all others (default: non-exclusive). You can change the setting in Bitwig's preference dialog for the controller script.
 
 ## Mode "ARM/SELECT"
-The upper buttons toggle the channel **ARMED**, the lower buttons select the active channel.
+The upper buttons toggle the channel **ARMED**, the lower buttons set the channel active.
 
 ## Mode "VALUE TYPE" 
 
@@ -25,7 +25,8 @@ The upper buttons 1-6 determine what type of value is assigned to the encoders (
 * **Parameters** (for the currently selected device)
 * **UserControls** (global)
 
-**Buttons 7 and 8** you can switch to the previous/next value page
+**Buttons 7 and 8** switch to the previous/next value page. The buttons are lit if there is such a page.
+For Pan, these button switch SEND1..SEND6. 
 
 
 [Morpher Demo][morpherDemo]
