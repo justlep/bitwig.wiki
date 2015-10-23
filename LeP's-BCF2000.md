@@ -1,4 +1,4 @@
-The image shows all functions of the script. Labels in [brackets] means **SHIFT + that button**.
+An overview of all functionalities. Labels like [BUTTON] means **SHIFT + BUTTON** pressed.
 
 [![][overviewImage]][overviewImage]
 
