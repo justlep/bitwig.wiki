@@ -20,7 +20,7 @@ The Morpher of my script works for any value type that is currently selected for
 4. You can now use the faders to mix the other snapshots into the reference.
    Fader all up meaning that snapshot will completely override the reference values. (try the demo if this is not clear)
 
-If the current value type for the encoders is **Volume**, **Pan**, **Send**, only the values of the currently controller 8 channels will be morphed.
+If the current value type for the encoders is **Volume**, **Pan** or **Send**, only the values of the currently controlled 8 channels will be morphed.
 
 If the current value type for the encoders is **Parameter**, only three parameter pages will be morphed: **Common**, **Envelope** and the **currently selected user-defined** page. (Implementation of parameter pages is very sub-optimal in Bitwig's Controller API :(. As of Bitwig 1.3 it doesn't work reliably for VST devices also).
 
