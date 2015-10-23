@@ -17,7 +17,8 @@ The upper buttons toggle the channel **ARMED**, the lower buttons set the channe
 
 ## Mode "VALUE TYPE" 
 
-The upper **buttons 1-6** determine what type of value is assigned to the encoders (red labels), the lower buttons do the same for the faders. Available value types are:
+The upper **buttons 1-6** determine what type of value is assigned to the encoders (red labels), the lower buttons do the same for the faders, so you can have any kind of value either on the encoders or on the faders anytime.  
+Available value types are:
 * **Volume** (per channel)
 * **Pan** (per channel)
 * **Send** (per channel)
