@@ -26,11 +26,11 @@ Available value types are:
 * **Parameters** (for the currently selected device)
 * **UserControls** (global)
 
-**Buttons 7 and 8** switch to the prev/next value page. These buttons remain dark if there is no such page.  
-What is being switched depends on the value type:
-* **Send**: page buttons switch SEND1 ... SEND6
-* **Parameters**: page buttons switch between the paramter pages **Common**, **Envelope** and any **user-created** ones. 
-* **UserControls** page buttons switch between 6 pages of freely-assignable user controls (8 per page).
+**Buttons 7 and 8** switch to the prev/next value page. The buttons remain dark if there is no such page. 
+What's controlled in the value page depends on the value type:
+* **Send**: pages 1 to 6 mean SEND1 to SEND6
+* **Parameters**: paramter pages **Common**, **Envelope** and any **user-created** ones. 
+* **UserControls** page buttons switch between 6 pages of freely-assignable user controls (8 per page, 48 altogether).
 
 [Morpher Demo][morpherDemo]
 
