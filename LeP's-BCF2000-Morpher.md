@@ -20,7 +20,7 @@ The Morpher of my script works for any value type that is currently selected for
 2. You can save a snapshot by pressing **SHIFT + one of the lower buttons**.
 3. Clicking one of the lower buttons (without SHIFT) sets that snapshot as the new reference (and loads its values). The Fader of the snapshot will lift a little for better orientation.
 4. You can now use the faders to mix the other snapshots into the reference.
-   A single fader all up meaning that snapshot will completely override the reference values (It gets clearer if you tried the demo before). However, you can mix as many snapshots as you like.
+   A single fader all up meaning that snapshot will completely override the reference values (It gets clearer if you tried the [demo][morpherDemoUrl] before). However, you can mix as many snapshots as you like.
 
 #### Notes for the different value types:
 If the current value type for the encoders is **Volume**, **Pan** or **Send**, only the values of the currently controlled 8 channels will be morphed.
