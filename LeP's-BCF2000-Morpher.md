@@ -1,6 +1,6 @@
 The snapshot Morpher is a concept I'd love to see implemented as a Bitwig device someday. The idea is following:
 
-1. The upper encoders are controlling some value type, e.g. usercontrols. In Bitwig, you map those usercontrols to a couple of parameter of some Synth or FX. 
+1. The upper encoders are controlling some value type, e.g. usercontrols. In Bitwig, you map those usercontrols to a couple of parameters of some Synth or FX. 
 2. You like the sound and make a snapshot of the current status of all usercontrols. 
 3. You twist the encoders (across all theirs pages) till the next nice sound, and you make a second snapshot  and so forth.  
 4. Next, you choose one of the saved snapshots to become your **"reference"**. 
