@@ -39,8 +39,11 @@ What's controlled in the value page depends on the value type:
 ## Mute noisy faders
 You can "mute" the faders temporarily by pressing **SHIFT+STOP**, so they won't follow value changes in Bitwig anymore but still send MIDI data when YOU move them. When you re-enable them, they will be positioned correctly again.
 
+## Push+twist encoders for higher precision
+Holding an encoder pushed while twisting it allows for 4 times finer value adjustments. I liked that idea in Bitwig's own BCF script by Volker Schumacher.
+
 ## Mode "Morpher"
-The morpher is [explained here][morpherPageUrl].
+My favourite feature is [explained here][morpherPageUrl].
 
 [morpherPageUrl]: https://github.com/justlep/bitwig/wiki/LeP's-BCF2000-Morpher
 [overviewImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/LeP's-BCF-2000.png
