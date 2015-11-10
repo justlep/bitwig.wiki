@@ -28,6 +28,8 @@ If the current value type for the encoders is **Volume**, **Pan** or **Send**, o
 
 If the current value type for the encoders is **Parameter**, only three parameter pages will be morphed: **Common**, **Envelope** and the **currently selected user-defined** page. (Implementation of parameter pages is suboptimal in Bitwig's Controller API unfortunately).
 
+If the current value type for the encoders is **UserControl**, then the Morpher snapshots contain all 48 UserControl values. That way, if you mapped 24 of them to one synth and the other 24 to some effect device or so, by moving the morph faders you will change both devices' sound simultaneously.
+
 #### No persistence, no per-device snapshots
 * Morpher's snapshots exist **only for the current Bitwig session**. There is no way to save them for next day.
 * Snapshots are saved per value type but **NOT** for a specific device. For each value type (Volumes, Pans, Sends, Macros, Params, UserControls), up to 8 snapshots can be defined. 
