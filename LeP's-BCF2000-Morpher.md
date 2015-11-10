@@ -26,6 +26,7 @@ The Morpher of my script works for any value type that is currently selected for
 #### Remarks for the different value types on the encoders:
 If the current value type for the encoders is...
 * **Volume**, **Pan** or **Send**, only the 8 channels of the current channel page will be effected
+  (in case of Send, **all** Sends (Send1-Send6) of each of the 8 channels is morphed)
 * **Parameter**, only three parameter pages will be morphed: **Common**, **Envelope** and the **currently selected user-defined** page. (Implementation of parameter pages is suboptimal in Bitwig's Controller API unfortunately).
 * **UserControl**, then the Morpher snapshots contain all 48 UserControl values. That way, if you mapped 24 of them to one synth and the other 24 to some effect device or so, by moving the morph faders you will change both devices' sound simultaneously.
 
