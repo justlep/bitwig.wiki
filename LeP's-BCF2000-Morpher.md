@@ -19,7 +19,7 @@ The Morpher of my script works for any value type that is currently selected for
    The lower buttons now represent 8 slots for snapshots (buttons light red if they contain a snapshot).  
    The faders control how much of the respective snapshot is getting mixed into the selected reference.
 2. You can save a snapshot by pressing **SHIFT + one of the lower buttons**.
-3. Clicking one of the lower buttons (without SHIFT) sets that snapshot as the new reference (and loads its values). The Fader of the snapshot will lift a little for better orientation.
+3. Clicking one of the lower buttons (without SHIFT) sets that snapshot as the new reference (and loads its values). The Fader of the snapshot will lift a little for better orientation while all other faders move fully down.
 4. You can now use the faders to mix the other snapshots into the reference.
    A single fader all up meaning that snapshot will completely override the reference values (It gets clearer if you tried the [demo][morpherDemoUrl] before). However, you can mix as many snapshots as you like.
 
