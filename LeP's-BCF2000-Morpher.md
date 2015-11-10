@@ -1,4 +1,5 @@
-The snapshot Morpher is a concept I'd love to see implemented as a Bitwig device someday. The idea is following:
+The Snapshot Morpher is a concept I'd love to see implemented as a Bitwig device someday. It's inspired by the [Sound Morph feature of Microtonic][microtonicMorphVidUrl] except for that you can morph not only between two but **8** snapshots, and not only for one device's parameters. 
+The idea is following:
 
 1. The upper encoders are controlling some value type, e.g. usercontrols. In Bitwig, you map those usercontrols to a couple of parameters of some Synth or FX. 
 2. You like the sound and make a snapshot of the current status of all usercontrols. 
@@ -36,3 +37,4 @@ That's it. Hope you like it :)
 
 [morpherDemoUrl]: http://dl.justlep.net/morpher/
 [overviewImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/LeP's-BCF-2000.png
+[microtonicMorphVidUrl]: https://www.youtube.com/watch?v=dAg8lUXbls4&feature=youtu.be&t=364
