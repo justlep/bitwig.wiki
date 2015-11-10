@@ -24,11 +24,10 @@ The Morpher of my script works for any value type that is currently selected for
    A single fader all up meaning that snapshot will completely override the reference values (It gets clearer if you tried the [demo][morpherDemoUrl] before). However, you can mix as many snapshots as you like.
 
 #### Remarks for the different value types on the encoders:
-If the current value type for the encoders is **Volume**, **Pan** or **Send**, only the values of the currently controlled 8 channels will be morphed.
-
-If the current value type for the encoders is **Parameter**, only three parameter pages will be morphed: **Common**, **Envelope** and the **currently selected user-defined** page. (Implementation of parameter pages is suboptimal in Bitwig's Controller API unfortunately).
-
-If the current value type for the encoders is **UserControl**, then the Morpher snapshots contain all 48 UserControl values. That way, if you mapped 24 of them to one synth and the other 24 to some effect device or so, by moving the morph faders you will change both devices' sound simultaneously.
+If the current value type for the encoders is...
+* **Volume**, **Pan** or **Send**, only the 8 channels of the current channel page will be effected
+* **Parameter**, only three parameter pages will be morphed: **Common**, **Envelope** and the **currently selected user-defined** page. (Implementation of parameter pages is suboptimal in Bitwig's Controller API unfortunately).
+* **UserControl**, then the Morpher snapshots contain all 48 UserControl values. That way, if you mapped 24 of them to one synth and the other 24 to some effect device or so, by moving the morph faders you will change both devices' sound simultaneously.
 
 #### No persistence, no per-device snapshots
 * Morpher's snapshots exist **only for the current Bitwig session**. There is no way to save them for next day.
