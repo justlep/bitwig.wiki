@@ -47,4 +47,4 @@ My favourite feature is [explained here][morpherPageUrl].
 
 [morpherPageUrl]: https://github.com/justlep/bitwig/wiki/LeP's-BCF2000-Morpher
 [overviewImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/LeP's-BCF-2000.png
-[mainButtonsImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/fragments/main-buttons.png
+[mainButtonsImage]: https://raw.githubusercontent.com/justlep/bitwig/master/doc/Behringer%20BCF2000/img/wikiOnly/main-buttons.png
