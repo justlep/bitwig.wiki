@@ -42,6 +42,9 @@ You can "mute" the faders temporarily by pressing **SHIFT+STOP**, so they won't 
 ## Push+twist encoders for higher precision
 Holding an encoder pushed while twisting it allows for 4 times finer value adjustments. I liked that idea in Bitwig's own BCF script by Volker Schumacher.
 
+## Auto-reset PunchIn/PunchOut when Playback stops
+By pressing the Shift+PunchOut button, you can toggle that both PunchIn and PunchOut will get turned off automatically whenever transport stops. This feature is enabled by default.
+
 ## Mode "Morpher"
 My favourite feature is [explained here][morpherPageUrl].
 
