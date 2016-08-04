@@ -27,13 +27,12 @@ The Morpher of my script works for any value type that is currently selected for
 If the current value type for the encoders is...
 * **Volume**, **Pan** or **Send**: only the 8 channels of the current channel page will be effected
   (in case of Send, **all** Sends (Send1-Send6) of each of the 8 channels is morphed)
-* **Parameter**: only three parameter pages will be morphed: **Common**, **Envelope** and the **currently selected user-defined** page. (Implementation of parameter pages is suboptimal in Bitwig's Controller API unfortunately).
-* **UserControl**: each Morpher snapshot contains all 48 UserControl values. That way, if you mapped 24 of them to one synth and the other 24 to some effect device or so, by moving the morph faders you will change both devices' sound simultaneously.
+* **Parameter**: parameters of **all** pages of the currently selected device will be morphed simultaneously, i.e. the fixed pages **Common** + **Envelope** as well as the **user-defined** ones. Morphable snapshots are saved per device.
+* **UserControl**: Morpher will morph all 48 UserControl values. That way, if you mapped 24 of them to one device and the other 24 to some other device, by moving the morph faders you will change **both** devices' sound simultaneously.
 
-#### No persistence, no per-device snapshots
-* Morpher's snapshots exist **only for the current Bitwig session**. There is no way to save them for next day.
-* Snapshots are saved per value type but **NOT** for a specific device. For each value type (Volumes, Pans, Sends, Macros, Params, UserControls), up to 8 snapshots can be defined. 
-* You can define snapshots, e.g. for Macro values, while DeviceA is active, and then play around with the morph faders. If you then select some DeviceB instead, the morph result will have more/less unpredictable (and exciting?) results.
+#### No persistence
+* For each value type (Volumes, Pans, Sends, Macros, Params, UserControls), up to 8 snapshots can be defined. However, Morpher's snapshots exist **only for the current Bitwig session**. There is no way to save them for next day.
+
 
 That's it. Hope you like it :)
 
