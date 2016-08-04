@@ -32,7 +32,7 @@ If the current value type for the encoders is...
 * **UserControl**: Morpher will morph all 48 UserControl values. That way, if you mapped 24 of them to one device and the other 24 to some other device, by moving the morph faders you will change **both** devices' sound simultaneously.
 
 #### No persistence
-* For each value type (Volumes, Pans, Sends, Macros, Params, UserControls), up to 8 snapshots can be defined. However, Morpher's snapshots exist **only for the current Bitwig session**. There is no way to save them for next day.
+* For each value type (Volumes, Pans, Sends, Macros, Params, UserControls), up to 8 snapshots can be defined. However, Morpher's snapshots **exist only for the current Bitwig session**. Once you close Bitwig, they are lost.
 
 
 That's it. Hope you like it :)
