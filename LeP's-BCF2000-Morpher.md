@@ -28,7 +28,7 @@ If the current value type for the encoders is...
 * **Volume**, **Pan** or **Send**: only the 8 channels of the current channel page will be effected
   (in case of Send, **all** Sends (Send1-Send6) of each of the 8 channels is morphed)
 * **Macro**: The 8 macros values of the currently selected device will be morphed. Morphable snapshots are saved and recalled per device, so switching devices while Morpher is possible, and 8 snapshot can be saved for any device type.
-* **Parameter**: parameters of **all** pages of the currently selected device will be morphed simultaneously, i.e. the fixed pages **Common** + **Envelope** as well as the **user-defined** ones. Morphable snapshots are saved and recalled per device.
+* **Parameter**: parameters of the currently selected remote controls page of the currently selected device will be morphed. Morphable snapshots are saved and recalled per device.
 * **UserControl**: Morpher will morph all 48 UserControl values. That way, if you mapped 24 of them to one device and the other 24 to some other device, by moving the morph faders you will change **both** devices' sound simultaneously.
 
 #### No persistence
